@@ -97,7 +97,7 @@ are kept conceptually separate; realized-volatility amplification is not labeled
 
 ### Advanced dependence diagnostics
 
-![Rolling correlation horizons](docs/assets/03_rolling_correlation_horizons.png)
+![Rolling correlation horizons](docs/assets/03_rolling_correlation_horizons_v2.png)
 
 ![Conditional quantile beta](docs/assets/10_quantile_beta_profile.png)
 

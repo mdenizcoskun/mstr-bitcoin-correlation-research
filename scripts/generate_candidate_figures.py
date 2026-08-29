@@ -24,7 +24,7 @@ GRAY = "#6B7280"
 PUBLISH = ROOT / "docs" / "assets"
 PUBLISHED_FIGURES = {
     "02_return_dependence_scatter.png",
-    "03_rolling_correlation_horizons.png",
+    "03_rolling_correlation_horizons_v2.png",
     "04_dynamic_beta_and_betagap.png",
     "08_realized_volatility_amplification.png",
     "10_quantile_beta_profile.png",
@@ -194,7 +194,7 @@ def main() -> None:
         transform=ax.transAxes,
         fontsize=9,
     )
-    finish(fig, "03_rolling_correlation_horizons.png")
+    finish(fig, "03_rolling_correlation_horizons_v2.png")
 
     # 04 — observed beta versus balance-sheet sensitivity
     rolling = rolling_dependence(daily["mstr_return"], daily["btc_spot_return"], 60)
