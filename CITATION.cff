@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: MSTR-BTC Dependence Atlas
+message: If you use this research software, please cite this repository.
+type: software
+authors:
+  - family-names: Coskun
+    given-names: Murat Deniz
+version: 0.1.0
+date-released: 2026-08-29
+license: Apache-2.0
+
