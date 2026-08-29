@@ -182,8 +182,7 @@ def main() -> None:
         if window == 60:
             low, high = rolling_fisher_interval(corr, window)
             ax.fill_between(dates, low, high, color=BLUE, alpha=0.12, label="60d pointwise 95% CI")
-    ax.axhline(0, color="black", lw=0.7)
-    ax.set(title="Rolling Correlation Across Horizons", ylabel="Correlation", ylim=(-0.1, 1.02))
+    ax.set(title="Rolling Correlation Across Horizons", ylabel="Correlation", ylim=(0.4, 1.02))
     regime_changes = daily["true_beta"].diff().abs() > 0.20
     for event_date in dates[regime_changes.to_numpy()]:
         ax.axvline(event_date, color=GRAY, lw=0.7, ls=":", alpha=0.55)
