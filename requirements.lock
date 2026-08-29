@@ -13,7 +13,7 @@ anyio==4.14.2
 appnope==1.0.0
     # via ipykernel
 arch==7.2.0
-    # via mstr-btc-dependence-atlas (pyproject.toml)
+    # via mstr-bitcoin-correlation-research (pyproject.toml)
 argon2-cffi==25.1.0
     # via jupyter-server
 argon2-cffi-bindings==26.1.0
@@ -62,9 +62,9 @@ debugpy==1.8.21
 defusedxml==0.7.1
     # via nbconvert
 duckdb==1.2.2
-    # via mstr-btc-dependence-atlas (pyproject.toml)
+    # via mstr-bitcoin-correlation-research (pyproject.toml)
 exchange-calendars==4.9
-    # via mstr-btc-dependence-atlas (pyproject.toml)
+    # via mstr-bitcoin-correlation-research (pyproject.toml)
 executing==2.2.1
     # via stack-data
 fastjsonschema==2.22.2
@@ -92,7 +92,7 @@ iniconfig==2.3.0
 ipykernel==6.29.5
     # via
     #   jupyterlab
-    #   mstr-btc-dependence-atlas (pyproject.toml)
+    #   mstr-bitcoin-correlation-research (pyproject.toml)
 ipython==9.17.0
     # via ipykernel
 ipython-pygments-lexers==1.1.1
@@ -149,7 +149,7 @@ jupyter-server==2.21.0
 jupyter-server-terminals==0.5.4
     # via jupyter-server
 jupyterlab==4.6.3
-    # via mstr-btc-dependence-atlas (pyproject.toml)
+    # via mstr-bitcoin-correlation-research (pyproject.toml)
 jupyterlab-pygments==0.3.0
     # via nbconvert
 jupyterlab-server==2.28.0
@@ -166,7 +166,7 @@ markupsafe==3.0.3
     #   nbconvert
 matplotlib==3.10.1
     # via
-    #   mstr-btc-dependence-atlas (pyproject.toml)
+    #   mstr-bitcoin-correlation-research (pyproject.toml)
     #   seaborn
 matplotlib-inline==0.2.2
     # via
@@ -177,19 +177,19 @@ mistune==3.3.4
 multitasking==0.0.13
     # via yfinance
 mypy==1.15.0
-    # via mstr-btc-dependence-atlas (pyproject.toml)
+    # via mstr-bitcoin-correlation-research (pyproject.toml)
 mypy-extensions==1.1.0
     # via mypy
 nbclient==0.10.2
     # via
-    #   mstr-btc-dependence-atlas (pyproject.toml)
+    #   mstr-bitcoin-correlation-research (pyproject.toml)
     #   nbconvert
 nbconvert==7.17.1
     # via jupyter-server
 nbformat==5.10.4
     # via
     #   jupyter-server
-    #   mstr-btc-dependence-atlas (pyproject.toml)
+    #   mstr-bitcoin-correlation-research (pyproject.toml)
     #   nbclient
     #   nbconvert
 nest-asyncio==1.6.0
@@ -202,7 +202,7 @@ numpy==2.2.4
     #   contourpy
     #   exchange-calendars
     #   matplotlib
-    #   mstr-btc-dependence-atlas (pyproject.toml)
+    #   mstr-bitcoin-correlation-research (pyproject.toml)
     #   pandas
     #   pandas-stubs
     #   patsy
@@ -229,12 +229,12 @@ pandas==2.2.3
     # via
     #   arch
     #   exchange-calendars
-    #   mstr-btc-dependence-atlas (pyproject.toml)
+    #   mstr-bitcoin-correlation-research (pyproject.toml)
     #   seaborn
     #   statsmodels
     #   yfinance
 pandas-stubs==2.2.3.250308
-    # via mstr-btc-dependence-atlas (pyproject.toml)
+    # via mstr-bitcoin-correlation-research (pyproject.toml)
 pandocfilters==1.5.1
     # via nbconvert
 parso==0.8.7
@@ -248,7 +248,7 @@ pexpect==4.9.0
 pillow==12.3.0
     # via matplotlib
 pip-tools==7.6.1
-    # via mstr-btc-dependence-atlas (pyproject.toml)
+    # via mstr-bitcoin-correlation-research (pyproject.toml)
 platformdirs==4.11.5
     # via
     #   jupyter-core
@@ -270,11 +270,11 @@ ptyprocess==0.7.0
 pure-eval==0.2.3
     # via stack-data
 pyarrow==25.0.1
-    # via mstr-btc-dependence-atlas (pyproject.toml)
+    # via mstr-bitcoin-correlation-research (pyproject.toml)
 pycparser==3.0
     # via cffi
 pydantic==2.11.1
-    # via mstr-btc-dependence-atlas (pyproject.toml)
+    # via mstr-bitcoin-correlation-research (pyproject.toml)
 pydantic-core==2.33.0
     # via pydantic
 pygments==2.21.0
@@ -292,10 +292,10 @@ pyproject-hooks==1.2.0
     #   pip-tools
 pytest==9.1.1
     # via
-    #   mstr-btc-dependence-atlas (pyproject.toml)
+    #   mstr-bitcoin-correlation-research (pyproject.toml)
     #   pytest-cov
 pytest-cov==6.0.0
-    # via mstr-btc-dependence-atlas (pyproject.toml)
+    # via mstr-bitcoin-correlation-research (pyproject.toml)
 python-dateutil==2.9.0.post0
     # via
     #   arrow
@@ -309,7 +309,7 @@ pytz==2026.3.post1
     #   pandas
     #   yfinance
 pywavelets==1.8.0
-    # via mstr-btc-dependence-atlas (pyproject.toml)
+    # via mstr-bitcoin-correlation-research (pyproject.toml)
 pyyaml==6.0.3
     # via jupyter-events
 pyzmq==27.2.0
@@ -325,7 +325,7 @@ referencing==0.37.0
 requests==2.34.2
     # via
     #   jupyterlab-server
-    #   mstr-btc-dependence-atlas (pyproject.toml)
+    #   mstr-bitcoin-correlation-research (pyproject.toml)
     #   yfinance
 rfc3339-validator==0.1.4
     # via
@@ -342,17 +342,17 @@ rpds-py==2026.6.3
     #   jsonschema
     #   referencing
 ruff==0.11.2
-    # via mstr-btc-dependence-atlas (pyproject.toml)
+    # via mstr-bitcoin-correlation-research (pyproject.toml)
 scikit-learn==1.6.1
-    # via mstr-btc-dependence-atlas (pyproject.toml)
+    # via mstr-bitcoin-correlation-research (pyproject.toml)
 scipy==1.15.2
     # via
     #   arch
-    #   mstr-btc-dependence-atlas (pyproject.toml)
+    #   mstr-bitcoin-correlation-research (pyproject.toml)
     #   scikit-learn
     #   statsmodels
 seaborn==0.13.2
-    # via mstr-btc-dependence-atlas (pyproject.toml)
+    # via mstr-bitcoin-correlation-research (pyproject.toml)
 send2trash==2.1.0
     # via jupyter-server
 setuptools==84.0.0
@@ -370,7 +370,7 @@ stack-data==0.6.3
 statsmodels==0.14.4
     # via
     #   arch
-    #   mstr-btc-dependence-atlas (pyproject.toml)
+    #   mstr-bitcoin-correlation-research (pyproject.toml)
 terminado==0.18.1
     # via
     #   jupyter-server
@@ -437,6 +437,6 @@ websocket-client==1.9.1
 wheel==0.48.0
     # via pip-tools
 yfinance==0.2.54
-    # via mstr-btc-dependence-atlas (pyproject.toml)
+    # via mstr-bitcoin-correlation-research (pyproject.toml)
 
 # pip is intentionally managed by the environment bootstrap step.

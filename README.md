@@ -24,8 +24,8 @@ The project compares like-for-like transformations across four families:
 ## Quick start
 
 ```bash
-git clone https://github.com/mdenizcoskun/mstr-btc-dependence-atlas.git
-cd mstr-btc-dependence-atlas
+git clone https://github.com/mdenizcoskun/mstr-bitcoin-correlation-research.git
+cd mstr-bitcoin-correlation-research
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
@@ -39,7 +39,7 @@ pytest
 Run public daily ingestion separately (network access required):
 
 ```bash
-export SEC_USER_AGENT="mstr-btc-dependence-atlas your-email@example.com"
+export SEC_USER_AGENT="mstr-bitcoin-correlation-research your-email@example.com"
 mstrbtc ingest-public --start 2020-08-11
 ```
 

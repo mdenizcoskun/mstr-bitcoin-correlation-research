@@ -10,6 +10,6 @@ def test_sec_user_agent_must_be_explicit(monkeypatch: pytest.MonkeyPatch) -> Non
 
 
 def test_sec_user_agent_preserves_legitimate_value(monkeypatch: pytest.MonkeyPatch) -> None:
-    value = "mstr-btc-dependence-atlas researcher@example.com"
+    value = "mstr-bitcoin-correlation-research researcher@example.com"
     monkeypatch.setenv("SEC_USER_AGENT", value)
     assert sec_user_agent_from_environment() == value
